@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokemon</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#1e1e1e] text-white min-h-screen">
+
+  <div class="flex justify-center mt-6">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg"
+         class="h-20 bg-white px-6 py-2 rounded"/>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-3 mt-6 px-4">
+    <input id="searchInput" type="text" placeholder="search your pokemon"
+      class="px-4 py-2 rounded text-black w-48"/>
+
+    <select class="px-4 py-2 rounded text-black">
+      <option>all</option>
+      <option>fire</option>
+      <option>grass</option>
+    </select>
+
+    <input type="text" placeholder="sort"
+      class="px-4 py-2 rounded text-black w-32"/>
+
+    <button onclick="renderPokemon()"
+      class="bg-green-600 px-6 py-2 rounded font-bold">
+      seach
+    </button>
+  </div>
+
+  <div id="pokemonList"
+    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 p-6">
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
